@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Ur Watchmaker</title>
+  <meta name="description" content="Bring your watch to Ur — servicing, restoration and commissions at the atelier on Svartbäcksgatan, Uppsala." />
+  <meta property="og:title" content="Contact — Ur Watchmaker" />
+  <meta property="og:image" content="/ur/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/ur/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Public+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="contact"></header>
+
+  <main>
+    <section class="page-hero page-hero-contact">
+      <p class="kicker">Contact</p>
+      <h1>Tell us about<br /><em>your watch.</em></h1>
+      <p class="lede">Its maker, its age, its story — and what you'd like it to do again. Erik reads every letter at the bench, and replies within a week.</p>
+    </section>
+
+    <section class="contact-grid section">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>Servicing</option>
+            <option>Restoration</option>
+            <option>Commission</option>
+            <option>Just a question about time</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Tell us about the watch</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-brass" type="submit">Send the letter</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-side">
+        <div class="side-card">
+          <p class="kicker">The atelier</p>
+          <p><strong>Ur urmakare</strong><br />Svartbäcksgatan 21<br />753 32 Uppsala, Sweden</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Hours</p>
+          <p><strong>Mon–Fri</strong> 10:00 – 17:00<br /><strong>Sat</strong> by appointment<br /><strong>The bench</strong> is closed to visitors while a watch is open — but the doorbell works</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Write</p>
+          <p><a href="mailto:erik@ururmakare.se">erik@ururmakare.se</a><br /><a href="tel:+4618120455">+46 18 12 04 55</a></p>
+        </div>
+        <div class="side-card side-card-img">
+          <img src="/ur/img/leather-watch.jpg" alt="A stylish watch with a brown leather strap" />
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>

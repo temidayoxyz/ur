@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1B1B1E"/>
+  <circle cx="900" cy="230" r="150" fill="none" stroke="#B08D4F" stroke-width="3"/>
+  <path d="M900 110 L900 230 L965 265" stroke="#EFEAE0" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <circle cx="900" cy="230" r="10" fill="#B08D4F"/>
+  <text x="100" y="290" font-family="Georgia, serif" font-size="140" fill="#EFEAE0">Ur</text>
+  <text x="102" y="355" font-family="Georgia, serif" font-size="42" font-style="italic" fill="#B08D4F">time, well kept</text>
+  <text x="102" y="445" font-family="Arial, sans-serif" font-size="25" fill="#B08D4F" letter-spacing="6">WATCHMAKER'S ATELIER · UPPSALA · ONE BENCH</text>
+  <text x="102" y="515" font-family="Arial, sans-serif" font-size="21" fill="#E2DCCE">Servicing, restoration and commissions since 1948</text>
+</svg>
