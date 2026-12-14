@@ -215,29 +215,40 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 .btn-ghost-invert { border-color: rgba(239, 234, 224, 0.45); color: var(--ivory); }
 .btn-ghost-invert:hover { border-color: var(--brass); background: var(--brass); color: var(--anthra); }
 
-/* ── Hero ── */
+/* ── Hero (homepage only) ── */
 
-.hero {
+body.home .nav-list a.btn-brass { color: var(--anthra); }
+
+body.home .hero {
   position: relative;
+  background: var(--anthra);
+  display: grid;
+  grid-template-columns: minmax(0, 42%) minmax(0, 58%);
   min-height: 100svh;
-  display: flex;
-  align-items: flex-end;
-  isolation: isolate;
+  align-items: stretch;
   overflow: hidden;
 }
 
-.hero-media {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
+body.home .hero-media {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  overflow: hidden;
 }
 
-.hero-media img {
+body.home .hero-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.62) saturate(0.8);
+  filter: saturate(0.85);
   animation: heroScale 21s ease-out forwards;
+}
+
+body.home .hero-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(27, 27, 30, 0.22);
 }
 
 @keyframes heroScale {
@@ -245,39 +256,54 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   to { transform: scale(1); }
 }
 
-.hero-media::after {
-  content: '';
+body.home .hero-content {
+  padding: 9rem 4rem 4rem 7.5rem;
+  align-self: center;
+  max-width: 640px;
+  margin: 0;
+  width: auto;
+}
+
+body.home .hero h1 { font-size: clamp(2.8rem, 6vw, 5.2rem); }
+
+body.home .hero-services {
+  list-style: none;
+  margin-top: 2.8rem;
+  border-top: 1px solid var(--line);
+}
+
+body.home .hero-services a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+  min-height: 44px;
+  padding: 0.85rem 0;
+  text-decoration: none;
+}
+
+body.home .hs-name {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--ivory);
+  transition: color 0.25s;
+}
+
+body.home .hero-services a:hover .hs-name { color: var(--brass); }
+
+body.home .hs-meta {
+  font-size: 0.82rem;
+  color: rgba(239, 234, 224, 0.8);
+  text-align: right;
+}
+
+body.home .hero-clock {
   position: absolute;
-  inset: 0;
-  background: rgba(27,27,30,0.78);
-}
-
-.hero-content {
-  position: relative;
-  max-width: 1240px;
-  margin: 0 auto;
-  padding: 8rem 2rem 4.5rem;
-  width: 100%;
-}
-
-.hero h1 {
-  font-size: clamp(3rem, 8vw, 6.4rem);
-  margin-bottom: 1.5rem;
-}
-
-.lede {
-  max-width: 46ch;
-  font-size: 1.02rem;
-  color: rgba(239, 234, 224, 0.85);
-  margin-bottom: 2.2rem;
-}
-
-.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
-
-.hero-clock {
-  position: absolute;
-  top: 21%;
-  right: 6%;
+  top: 50%;
+  right: auto;
+  left: calc(42% - 85px);
+  transform: translateY(-50%) rotate(2deg);
+  z-index: 3;
   text-align: center;
   border: 1px solid rgba(239, 234, 224, 0.3);
   background: rgba(27, 27, 30, 0.55);
@@ -290,30 +316,54 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   align-items: center;
   justify-content: center;
   gap: 0.2rem;
-  transform: rotate(2deg);
 }
 
-.clock-label {
+body.home .clock-label {
   font-size: 0.75rem;
   letter-spacing: 0.24em;
   color: var(--brass);
   font-weight: 600;
 }
 
-.clock-num {
+body.home .clock-num {
   font-family: var(--font-display);
   font-size: 2.4rem;
   line-height: 1;
   color: var(--ivory);
 }
 
-.clock-cap {
+body.home .clock-cap {
   font-size: 0.75rem;
-  color: rgba(239, 234, 224, 0.7);
+  color: rgba(239, 234, 224, 0.75);
   line-height: 1.5;
 }
 
-@media (max-width: 820px) { .hero-clock { display: none; } }
+@media (max-width: 820px) {
+  body.home .hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  body.home .hero-media { height: 340px; }
+
+  body.home .hero-content {
+    padding: 3rem 1.25rem 3.5rem;
+    align-self: auto;
+  }
+
+  body.home .hero-clock {
+    left: auto;
+    right: 2.5rem;
+    top: 250px;
+    transform: rotate(2deg);
+    width: 140px;
+    height: 140px;
+    padding: 1rem 1.2rem;
+  }
+
+  body.home .clock-num { font-size: 1.9rem; }
+}
+
 
 /* ── Sections ── */
 
