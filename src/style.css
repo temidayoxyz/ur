@@ -10,7 +10,7 @@
   --ivory: #EFEAE0;
   --ivory-dim: #E2DCCE;
   --brass: #B08D4F;
-  --brass-deep: #8F6F38;
+  --brass-deep: #A17F45;
   --felt: #2F4A3A;
   --ink: #24221E;
   --ink-soft: #6A655A;
@@ -260,14 +260,6 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   width: 100%;
 }
 
-.kicker {
-  font-size: 0.75rem;
-  letter-spacing: 0.26em;
-  color: var(--brass);
-  margin-bottom: 1.1rem;
-  font-weight: 600;
-}
-
 .hero h1 {
   font-size: clamp(3rem, 8vw, 6.4rem);
   margin-bottom: 1.5rem;
@@ -290,7 +282,6 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   border: 1px solid rgba(239, 234, 224, 0.3);
   background: rgba(27, 27, 30, 0.55);
   padding: 1.5rem 2rem;
-  -webkit-backdrop-filter: blur(6px);
   border-radius: 50%;
   width: 170px;
   height: 170px;
@@ -716,7 +707,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 .side-card strong { color: var(--ivory); font-weight: 500; }
 
 .side-card a { color: var(--brass); text-decoration: none; transition: color 0.25s; }
-.side-card a:hover { color: var(--brass-deep); }
+.side-card a:hover { color: var(--ivory); }
 
 .side-card-img { padding: 0; border: none; background: none; }
 .side-card-img img { aspect-ratio: 16 / 10; object-fit: cover; width: 100%; }
@@ -789,7 +780,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   gap: 1rem;
   flex-wrap: wrap;
   font-size: 0.78rem;
-  color: rgba(239, 234, 224, 0.42);
+  color: rgba(239, 234, 224, 0.6);
 }
 
 .footer-bottom .tick { color: var(--brass); }
