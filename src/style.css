@@ -39,7 +39,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.12; }
 
-h1 em, h2 em { font-style: italic; color: var(--brass); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--brass); color: var(--anthra); }
 
@@ -99,11 +99,10 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 500;
   color: var(--brass);
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -120,7 +119,6 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
   font-size: 0.82rem;
   font-weight: 500;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: rgba(239, 234, 224, 0.68);
   padding: 0.3rem 0;
   position: relative;
@@ -202,7 +200,6 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   padding: 0.95rem 2.2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -252,7 +249,7 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(27, 27, 30, 0.94) 0%, rgba(27, 27, 30, 0.42) 55%, rgba(27, 27, 30, 0.55) 100%);
+  background: rgba(27,27,30,0.78);
 }
 
 .hero-content {
@@ -264,9 +261,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.26em;
-  text-transform: uppercase;
   color: var(--brass);
   margin-bottom: 1.1rem;
   font-weight: 600;
@@ -295,7 +291,6 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
   background: rgba(27, 27, 30, 0.55);
   padding: 1.5rem 2rem;
   -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
   border-radius: 50%;
   width: 170px;
   height: 170px;
@@ -308,9 +303,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 }
 
 .clock-label {
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--brass);
   font-weight: 600;
 }
@@ -323,7 +317,7 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 }
 
 .clock-cap {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   color: rgba(239, 234, 224, 0.7);
   line-height: 1.5;
 }
@@ -382,10 +376,9 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 
 .smeta {
   display: block;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--brass);
 }
 
@@ -459,9 +452,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 }
 
 .num-label {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: rgba(239, 234, 224, 0.7);
 }
 
@@ -473,7 +465,7 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 .cta {
   text-align: center;
   max-width: none;
-  background: linear-gradient(170deg, var(--anthra-soft), var(--anthra));
+  background: var(--anthra-soft);
   border-top: 1px solid var(--line);
 }
 
@@ -492,8 +484,7 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--anthra-soft), var(--anthra));
+  background: var(--anthra-soft);
 }
 
 .page-hero h1 {
@@ -503,8 +494,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 
 .page-hero .lede { color: rgba(239, 234, 224, 0.78); max-width: 52ch; }
 
-.page-hero-atelier { background: linear-gradient(180deg, #20241F, var(--anthra)); }
-.page-hero-contact { background: linear-gradient(180deg, #26211B, var(--anthra)); }
+.page-hero-atelier { background: rgba(32,36,31,0.78); }
+.page-hero-contact { background: rgba(38,33,27,0.78); }
 
 /* ── Services page ── */
 
@@ -522,16 +513,15 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 
 .svc-img { overflow: hidden; }
 
-.svc-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 0.7s; }
+.svc-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 300ms; }
 
 .svc-row:hover .svc-img img { transform: scale(1.04); }
 
 .svc-tag {
   display: inline-block;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   color: var(--anthra);
   background: var(--brass);
   padding: 0.35rem 0.8rem;
@@ -558,9 +548,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
   color: var(--brass);
   display: inline-block;
   min-width: 110px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
 }
 
 @media (max-width: 860px) { .svc-row { grid-template-columns: 1fr; gap: 1.6rem; } }
@@ -595,9 +584,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 .nope-list strong {
   color: var(--brass);
   display: block;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   margin-bottom: 0.2rem;
 }
 
@@ -685,9 +673,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--brass);
   font-weight: 600;
 }
@@ -707,7 +694,7 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--brass);
 }
 
@@ -740,8 +727,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible { opacity: 1; transform: none; }
@@ -776,9 +763,8 @@ h1 em, h2 em { font-style: italic; color: var(--brass); }
 .footer-cols { display: flex; gap: 4rem; flex-wrap: wrap; }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--brass);
   margin-bottom: 1rem;
   font-weight: 600;
